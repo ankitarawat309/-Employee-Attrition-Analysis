@@ -55,3 +55,6 @@ These findings can help HR teams identify areas that may require further investi
 
 ## Disclaimer
 This project uses a sample HR analytics dataset. The findings represent associations in the available data and do not establish causation.
+## Power BI Dashboard
+
+![Employee Attrition Dashboard](Screenshot%202026-12-20%20190830.png)
